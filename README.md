@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Welcome!
 
-<!--
-**suBmit52/suBmit52** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thanks for stopping by.
 
-Here are some ideas to get you started:
+This GitHub profile is **not my primary account** and does not reflect my active work or contributions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👉 **My main GitHub account (active & up-to-date):**  
+🔗 https://github.com/SumitSnippetsHub
+
+All my projects, repositories, commits, and recent activity can be found there.
+
+I accidentally shared this profile in a few places earlier, so I’ve added this note to avoid any confusion.
+
+Thanks for your time! 😊
