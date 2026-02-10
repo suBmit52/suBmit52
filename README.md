@@ -5,7 +5,7 @@ Thanks for stopping by.
 This GitHub profile is **not my primary account** and does not reflect my active work or contributions.
 
 👉 **My main GitHub account (active & up-to-date):**  
-🔗 https://github.com/SumitSnippetsHub
+🔗 https://github.com/SuBmit52
 
 All my projects, repositories, commits, and recent activity can be found there.
 
