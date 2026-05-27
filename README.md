@@ -12,3 +12,5 @@ All my projects, repositories, commits, and recent activity can be found there.
 I accidentally shared this profile in a few places earlier, so I’ve added this note to avoid any confusion.
 
 Thanks for your time! 😊
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=suBmit52)](https://git.io/streak-stats)
